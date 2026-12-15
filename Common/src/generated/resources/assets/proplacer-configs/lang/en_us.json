@@ -1,0 +1,17 @@
+{
+  "proplacer.configuration.allow_fast_placement": "Allow Fast Placement",
+  "proplacer.configuration.allow_fast_placement.button": "Edit",
+  "proplacer.configuration.allow_fast_placement.tooltip": "§eAllow using Bedrock Edition-like fast block placement, with blocks being placed without leaving gaps or unwanted placements. Also enables placing blocks when clicking in mid-air while building.§r\n§6Additionally introduces a similar mechanic for quickly breaking blocks in a row or column in creative mode.§r\n§eToggle in-game via the dedicated key binding.§r\n§6Default Value: true§r",
+  "proplacer.configuration.allow_reach_around_placement": "Allow Reach Around Placement",
+  "proplacer.configuration.allow_reach_around_placement.button": "Edit",
+  "proplacer.configuration.allow_reach_around_placement.tooltip": "§eAllow using Bedrock Edition-like reach-around block placement, where a block can be placed directly in front of the block the player is standing on when clicking in mid-air for fast bridging.§r\n§6Default Value: true§r",
+  "proplacer.configuration.bypass_use_block": "Bypass Use Block",
+  "proplacer.configuration.bypass_use_block.button": "Edit",
+  "proplacer.configuration.bypass_use_block.tooltip": "§eTreat sneaking as active while placing blocks via the fast placement mechanic or reach-around. Allows block placement to work with interactable blocks such as chests and fence gates.§r\n§6Default Value: false§r",
+  "proplacer.configuration.normal_placement_blocks": "Normal Placement Blocks",
+  "proplacer.configuration.normal_placement_blocks.button": "Edit",
+  "proplacer.configuration.normal_placement_blocks.tooltip": "§eBlocks that are excluded from the fast placement mechanic.§r\n§6Format for every entry is \"<namespace>:<path>\". Tags are supported, must be in the format of \"#<namespace>:<path>\". Namespace may be omitted to use \"minecraft\" by default. May use asterisk as wildcard parameter via pattern matching, e.g. \"minecraft:*_shulker_box\" to match all shulker boxes no matter of color. Begin an entry with \"!\" to make sure it is excluded, useful e.g. when it has already been matched by another pattern.§r\n§eDefault Value: [minecraft:scaffolding]§r",
+  "proplacer.configuration.section.proplacer.client.toml": "%s Client Settings",
+  "proplacer.configuration.section.proplacer.client.toml.title": "%s Client Configuration",
+  "proplacer.configuration.title": "%s Configuration"
+}
